@@ -9,8 +9,8 @@ return {
       vim.g.undotree_WindowLayout = 3
       vim.g.undotree_SetFocusWhenToggle = 1
 
-      -- WINDOWS
-      vim.g.undotree_DiffCommand = "fc"
+      -- LINUX FIX: Use the native Linux diff tool instead of Windows fc
+      vim.g.undotree_DiffCommand = "diff"
 
       vim.g.undotree_TreeNodeShape = "*"
       vim.g.undotree_TreeVertShape = "|"
@@ -28,7 +28,7 @@ return {
       -- Maps Control + u to Undo (Caution: This replaces 'Scroll Up')
       vim.keymap.set("n", "<C-u>", "u", { desc = "Undo" })
 
-      -- Maps Control + z to Redo (This matches standard Windows behavior)
+      -- Maps Control + z to Redo (Matches standard behavior)
       vim.keymap.set("n", "<C-z>", "<C-r>", { desc = "Redo" })
     end,
   },
